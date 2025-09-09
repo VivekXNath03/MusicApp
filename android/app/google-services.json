@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "547692179456",
+    "project_id": "spotify9090",
+    "storage_bucket": "spotify9090.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:547692179456:android:2dc917df1e0258982428e5",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCx2vyiWBJN1m1DnFGlnqDmc5R1FXweks8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
